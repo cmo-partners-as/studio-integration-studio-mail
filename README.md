@@ -78,3 +78,7 @@ On CMO Studio, `CMO_MAIL_URL` and `CMO_MAIL_API_KEY` can be written into your pr
 ## License
 
 MIT, CMO Partners AS.
+
+## Credit
+
+Built by CMO Partners. **Used in:** [CMO Studio](https://studio.cmopartners.co/), [NorTender](https://nortender.no/).
