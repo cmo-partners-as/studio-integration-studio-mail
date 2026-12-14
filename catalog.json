@@ -1,0 +1,10 @@
+{
+  "slug": "studio-mail",
+  "name": "CMO Studio Mail",
+  "category": "messaging",
+  "summary": "Send transactional email and newsletters through the Resend-shaped POST /emails API with a Bearer key.",
+  "usedIn": ["CMO Studio", "NorTender"],
+  "language": "JavaScript (Node 22)",
+  "needs": ["CMO_MAIL_URL", "CMO_MAIL_API_KEY", "MAIL_FROM"],
+  "deployable": false
+}

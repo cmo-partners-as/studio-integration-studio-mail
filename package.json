@@ -1,0 +1,12 @@
+{
+  "name": "studio-mail-example",
+  "version": "1.0.0",
+  "description": "Send transactional email through CMO Studio Mail (Resend-shaped POST /emails API)",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "send": "node --env-file=.env examples/send.mjs",
+    "newsletter": "node --env-file=.env examples/newsletter.mjs"
+  }
+}
